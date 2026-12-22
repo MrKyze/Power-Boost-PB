@@ -60,7 +60,10 @@ Desteklenen 10 oyun (`Valorant`, `Counter-Strike 2`, `League of Legends`, `Fortn
 - Zaten `Nihai Performans` gibi tam güç planı kullanan masaüstü sistemlerde en belirgin FPS artışı, oyun içi grafik ön ayarlarının (`Maksimum Performans`) uygulanmasıyla elde edilir.
 
 
+
 English
+
+
 
 # ⚡ Power Boost V1
 
@@ -122,3 +125,9 @@ Includes tailored presets for 10 popular games (`Valorant`, `Counter-Strike 2`, 
 ## ⚠️ Disclaimer
 - Values shown under *"FPS test without opening a game"* are heuristic **estimates** based on synthetic hardware workloads and hardware scoring; use the **Real game test (PresentMon)** section for actual in-game measurements.
 - On desktop systems already running a full-power plan such as *Ultimate Performance*, the largest real-world FPS gains come from applying the **Maximum Performance** in-game graphics presets.
+
+
+
+Dowland Link 
+
+https://github.com/MrKyze/Power-Boost-PB/releases/tag/v1.0
