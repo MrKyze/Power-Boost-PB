@@ -129,7 +129,7 @@ Includes tailored presets for 10 popular games (`Valorant`, `Counter-Strike 2`, 
 
 Virus test
 https://www.virustotal.com/gui/file/be92fe6e7712c0476690400b0da7e527e53e6bd65374b9b63925277817dd246b?nocache=1
-
+https://www.filescan.io/uploads/6b2adb22d0d411e976eaba4d
 https://virusscan.jotti.org/en-US/filescanjob/qduke1w45u
 
 
