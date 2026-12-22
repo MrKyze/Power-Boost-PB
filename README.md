@@ -127,6 +127,14 @@ Includes tailored presets for 10 popular games (`Valorant`, `Counter-Strike 2`, 
 - On desktop systems already running a full-power plan such as *Ultimate Performance*, the largest real-world FPS gains come from applying the **Maximum Performance** in-game graphics presets.
 
 
+Virus test
+https://www.virustotal.com/gui/file/be92fe6e7712c0476690400b0da7e527e53e6bd65374b9b63925277817dd246b?nocache=1
+
+https://virusscan.jotti.org/en-US/filescanjob/qduke1w45u
+
+
+
+
 
 Dowland Link 
 
